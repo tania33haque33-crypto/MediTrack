@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/bg_lavender">
+
+    <!-- Search Bar -->
+    <androidx.appcompat.widget.SearchView
+        android:id="@+id/svSearchSales"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:queryHint="Search by medicine name"
+        android:iconifiedByDefault="false"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Add New Sale -->
+    <Button
+        android:id="@+id/btnAddSale"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add New Sale"
+        android:background="@drawable/btn_rounded"
+        android:textColor="@android:color/white"
+        android:padding="12dp"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- RecyclerView for Sales -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvSales"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="4dp"/>
+</LinearLayout>

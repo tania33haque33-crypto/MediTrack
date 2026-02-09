@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "415398741800",
+    "project_id": "meditrack-f9abf",
+    "storage_bucket": "meditrack-f9abf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:415398741800:android:7d89f5b5e8e24ecf2e721d",
+        "android_client_info": {
+          "package_name": "com.example.meditrack"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "415398741800-eajjnbl1sq3fgemjn908e4lg47v7ch8p.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.meditrack",
+            "certificate_hash": "3a474020df43687b01711244cc965db0e7526eeb"
+          }
+        },
+        {
+          "client_id": "415398741800-ce5rv9hs1to2vk7rfos9n4b26dso0i9o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAc0Ut915XsLqRdxqMvUOFzVWYPr8ESxhQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "415398741800-ce5rv9hs1to2vk7rfos9n4b26dso0i9o.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

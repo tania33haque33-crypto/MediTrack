@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="@drawable/bg_lavender">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:paddingTop="80dp">
+
+        <Button
+            android:id="@+id/btnBrowseMedicines"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Browse Medicines"
+            android:layout_marginBottom="16dp"/>
+
+        <Button
+            android:id="@+id/btnViewCart"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="View Cart"
+            android:layout_marginBottom="16dp"/>
+
+        <Button
+            android:id="@+id/btnOrderHistory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Order History"
+            android:layout_marginBottom="16dp"/>
+
+        <Button
+            android:id="@+id/btnRequestMedicine"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Request Medicine"
+            android:layout_marginBottom="16dp"/>
+
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Logout"
+            android:background="@android:color/holo_red_light"
+            android:textColor="@android:color/white"
+            android:layout_marginTop="32dp"/>
+
+    </LinearLayout>
+</ScrollView>

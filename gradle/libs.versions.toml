@@ -1,0 +1,42 @@
+[versions]
+androidGradlePlugin = "8.1.1"
+kotlin = "1.9.10"
+googleServices = "4.4.0"
+appCompat = "1.7.0"
+material = "1.12.0"
+activity = "1.9.0"
+constraintLayout = "2.1.4"
+playServicesAuth = "21.2.0" # ✅ keep explicit (not managed by BoM)
+recyclerView = "1.2.1"
+cardView = "1.0.0"
+junit = "4.13.2"
+extJunit = "1.1.5"
+espressoCore = "3.5.1"
+coreKtx = "1.12.0"
+firebaseDatabase = "20.3.0"
+activityVersion = "1.10.1"
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "androidGradlePlugin" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+
+[libraries]
+appcompat = { module = "androidx.appcompat:appcompat", version.ref = "appCompat" }
+material = { module = "com.google.android.material:material", version.ref = "material" }
+activity = { module = "androidx.activity:activity-ktx", version.ref = "activity" }
+constraintlayout = { module = "androidx.constraintlayout:constraintlayout", version.ref = "constraintLayout" }
+coreKtx = { module = "androidx.core:core-ktx", version.ref = "coreKtx" }
+
+# ✅ Removed firebaseAuth here (BoM manages it now)
+# firebaseAuth = { module = "com.google.firebase:firebase-auth", version.ref = "firebaseAuth" }
+
+playServicesAuth = { module = "com.google.android.gms:play-services-auth", version.ref = "playServicesAuth" }
+
+recyclerview = { module = "androidx.recyclerview:recyclerview", version.ref = "recyclerView" }
+cardview = { module = "androidx.cardview:cardview", version.ref = "cardView" }
+junit = { module = "junit:junit", version.ref = "junit" }
+extJunit = { module = "androidx.test.ext:junit", version.ref = "extJunit" }
+espressoCore = { module = "androidx.test.espresso:espresso-core", version.ref = "espressoCore" }
+
+firebaseDatabase = { module = "com.google.firebase:firebase-database", version.ref = "firebaseDatabase" }
+androidxActivity = { group = "androidx.activity", name = "activity", version.ref = "activityVersion" }

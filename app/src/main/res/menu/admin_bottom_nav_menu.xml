@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_dashboard"
+        android:title="Dashboard"
+        android:icon="@drawable/baseline_dashboard_24" />
+
+    <item
+        android:id="@+id/nav_medicines"
+        android:title="Medicines"
+        android:icon="@drawable/baseline_medication_24" />
+
+    <item
+        android:id="@+id/nav_sales"
+        android:title="Sales"
+        android:icon="@drawable/baseline_point_of_sale_24" />
+
+    <item
+        android:id="@+id/nav_inventory"
+        android:title="Inventory"
+        android:icon="@drawable/baseline_inventory_24" />
+
+    <item
+        android:id="@+id/nav_more"
+        android:title="More"
+        android:icon="@drawable/baseline_more_horiz_24" />
+</menu>
